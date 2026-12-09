@@ -22,6 +22,16 @@ const SHEET_TAB = 'PHOTO_STATS';
 const CACHE_TTL_MS = 5 * 60 * 1000; // 5 minutes in-memory cache
 const MIN_HERO_SCORE = 6; // Require >= 6 pts before promoting a photo to #1 hero
 
+const LEGACY_TOUR_ID_MAP: Record<string, string> = {
+  'km18-cloud-forest-tour': 'cali-hummingbird-cloud-forest-tour',
+  'hummingbirds': 'cali-hummingbird-cloud-forest-tour',
+};
+
+function canonicalizeTourId(id: string): string {
+  const clean = String(id || '').trim();
+  return LEGACY_TOUR_ID_MAP[clean] || clean;
+}
+
 let statsCache: { data: PhotoStatsMap; expiresAt: number } | null = null;
 let pendingFetch: Promise<PhotoStatsMap> | null = null;
 let tabVerified = false;
@@ -172,7 +182,7 @@ export async function getPhotoStatsMap(): Promise<PhotoStatsMap> {
         const row = rows[i];
         if (!row || !row[0] || !row[1]) continue;
 
-        const tourId = String(row[0]).trim();
+        const tourId = canonicalizeTourId(String(row[0]));
         const photoPath = normalizePhotoPath(String(row[1]));
         const thumbClicks = Math.max(0, Number(row[2]) || 0);
         const lightboxOpens = Math.max(0, Number(row[3]) || 0);
@@ -180,12 +190,20 @@ export async function getPhotoStatsMap(): Promise<PhotoStatsMap> {
         const lastUpdated = String(row[5] || '');
 
         if (!map[tourId]) map[tourId] = {};
+        const prev = map[tourId][photoPath];
+        const mergedThumb = (prev?.thumbClicks || 0) + thumbClicks;
+        const mergedLightbox = (prev?.lightboxOpens || 0) + lightboxOpens;
+        const mergedDwell = (prev?.dwellViews || 0) + dwellViews;
         map[tourId][photoPath] = {
-          thumbClicks,
-          lightboxOpens,
-          dwellViews,
-          score: computePhotoScore({ thumbClicks, lightboxOpens, dwellViews }),
-          lastUpdated,
+          thumbClicks: mergedThumb,
+          lightboxOpens: mergedLightbox,
+          dwellViews: mergedDwell,
+          score: computePhotoScore({
+            thumbClicks: mergedThumb,
+            lightboxOpens: mergedLightbox,
+            dwellViews: mergedDwell,
+          }),
+          lastUpdated: lastUpdated > (prev?.lastUpdated || '') ? lastUpdated : (prev?.lastUpdated || ''),
         };
       }
 

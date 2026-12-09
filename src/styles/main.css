@@ -2409,12 +2409,192 @@ img {
   color: #4b5563;
 }
 
+/* Visual Comparison Box (Hardcore vs. Relaxed Escape) */
+.tour-comparison-subtitle {
+  margin: -10px 0 20px 0;
+  font-size: 0.96rem;
+  color: #4b5563;
+  line-height: 1.55;
+}
+
+.tour-comparison-table {
+  border: 1px solid #fae1ec;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.tour-comp-header {
+  display: grid;
+  grid-template-columns: 1.05fr 1.25fr 1.4fr;
+  background: #fdf2f7;
+  border-bottom: 1px solid #fae1ec;
+  align-items: center;
+}
+
+.tour-comp-col-feature {
+  padding: 14px 16px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+  color: #6b7280;
+}
+
+.tour-comp-col-left,
+.tour-comp-col-right {
+  padding: 14px 16px;
+}
+
+.tour-comp-col-right {
+  background: linear-gradient(135deg, #fff0f6 0%, #fde2ee 100%);
+  border-left: 2px solid #f7bdd6;
+}
+
+.tour-comp-badge-muted {
+  display: inline-block;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #6b7280;
+}
+
+.tour-comp-badge-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.86rem;
+  font-weight: 800;
+  color: #ba0047;
+}
+
+.tour-comp-badge-brand i {
+  color: #e8005a;
+  font-size: 0.8rem;
+}
+
+.tour-comp-row {
+  display: grid;
+  grid-template-columns: 1.05fr 1.25fr 1.4fr;
+  border-bottom: 1px solid #fce7f3;
+  align-items: stretch;
+}
+
+.tour-comp-row:last-child {
+  border-bottom: none;
+}
+
+.tour-comp-feature {
+  padding: 14px 16px;
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: #1f2937;
+  display: flex;
+  align-items: center;
+  background: #ffffff;
+}
+
+.tour-comp-cell {
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  font-size: 0.91rem;
+  line-height: 1.45;
+}
+
+.tour-comp-left {
+  color: #6b7280;
+  background: #fafafa;
+  border-left: 1px solid #f3f4f6;
+}
+
+.tour-comp-right {
+  color: #1f2937;
+  font-weight: 600;
+  background: #fff9fb;
+  border-left: 2px solid #f7bdd6;
+}
+
+.tour-comp-cell-inner {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+}
+
+.tour-comp-left i {
+  color: #9ca3af;
+  margin-top: 3px;
+  flex-shrink: 0;
+  font-size: 0.95rem;
+}
+
+.tour-comp-right i {
+  color: #e8005a;
+  margin-top: 3px;
+  flex-shrink: 0;
+  font-size: 0.98rem;
+}
+
+.tour-comp-mobile-label {
+  display: none;
+}
+
 @media (max-width: 768px) {
   .tour-peace-grid {
     grid-template-columns: 1fr;
   }
   .tour-discovery-grid {
     grid-template-columns: 1fr;
+  }
+  .tour-comp-header {
+    display: none;
+  }
+  .tour-comparison-table {
+    border: none;
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .tour-comp-row {
+    grid-template-columns: 1fr;
+    border: 1px solid #fae1ec;
+    border-radius: 14px;
+    overflow: hidden;
+    background: #ffffff;
+  }
+  .tour-comp-row:last-child {
+    border-bottom: 1px solid #fae1ec;
+  }
+  .tour-comp-feature {
+    background: #fdf2f7;
+    color: #ba0047;
+    padding: 10px 14px;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    border-bottom: 1px solid #fce7f3;
+  }
+  .tour-comp-left,
+  .tour-comp-right {
+    border-left: none;
+    padding: 11px 14px;
+  }
+  .tour-comp-right {
+    border-top: 1px solid #fce7f3;
+    background: #fff6fa;
+  }
+  .tour-comp-mobile-label {
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 4px;
+    color: #6b7280;
+  }
+  .tour-comp-right .tour-comp-mobile-label {
+    color: #ba0047;
   }
 }
 

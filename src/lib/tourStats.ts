@@ -16,6 +16,16 @@ const SHEET_TAB = 'TOUR_STATS';
 const CACHE_TTL_MS = 5 * 60 * 1000; // 5 minutes in-memory cache
 const MIN_PROVEN_SCORE = 5; // Minimum weighted points to lock into popularity ranking
 
+const LEGACY_TOUR_ID_MAP: Record<string, string> = {
+  'km18-cloud-forest-tour': 'cali-hummingbird-cloud-forest-tour',
+  'hummingbirds': 'cali-hummingbird-cloud-forest-tour',
+};
+
+function canonicalizeTourId(id: string): string {
+  const clean = String(id || '').trim();
+  return LEGACY_TOUR_ID_MAP[clean] || clean;
+}
+
 let statsCache: { data: TourStatsMap; expiresAt: number } | null = null;
 let pendingFetch: Promise<TourStatsMap> | null = null;
 let tabVerified = false;
@@ -131,19 +141,24 @@ export async function getTourStatsMap(): Promise<TourStatsMap> {
         const row = rows[i];
         if (!row || !row[0]) continue;
 
-        const tourId = String(row[0]).trim();
+        const tourId = canonicalizeTourId(String(row[0]));
         const views = Math.max(0, Number(row[1]) || 0);
         const guideReferrals = Math.max(0, Number(row[2]) || 0);
         const bookClicks = Math.max(0, Number(row[3]) || 0);
         const lastUpdated = String(row[5] || '');
 
+        const prev = map[tourId];
+        const mergedViews = (prev?.views || 0) + views;
+        const mergedGuide = (prev?.guideReferrals || 0) + guideReferrals;
+        const mergedBook = (prev?.bookClicks || 0) + bookClicks;
+
         map[tourId] = {
           tourId,
-          views,
-          guideReferrals,
-          bookClicks,
-          score: computeTourScore(views, bookClicks),
-          lastUpdated,
+          views: mergedViews,
+          guideReferrals: mergedGuide,
+          bookClicks: mergedBook,
+          score: computeTourScore(mergedViews, mergedBook),
+          lastUpdated: lastUpdated > (prev?.lastUpdated || '') ? lastUpdated : (prev?.lastUpdated || ''),
         };
       }
 

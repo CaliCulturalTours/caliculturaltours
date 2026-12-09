@@ -601,8 +601,13 @@ const step2CouponPill = document.getElementById("step2-coupon-pill");
         dateInput.value = tomorrow.toISOString().split('T')[0];
 
         // Read URL query parameters "?tour=...&coupon=..."
+        const LEGACY_TOUR_QUERY_MAP = {
+            "km18-cloud-forest-tour": "cali-hummingbird-cloud-forest-tour",
+            "hummingbirds": "cali-hummingbird-cloud-forest-tour"
+        };
         const urlParams = new URLSearchParams(window.location.search);
-        const tourQuery = urlParams.get('tour');
+        const rawTourQuery = urlParams.get('tour');
+        const tourQuery = rawTourQuery ? (LEGACY_TOUR_QUERY_MAP[rawTourQuery] || rawTourQuery) : null;
         if (tourQuery) {
             tourSelect.value = tourQuery;
         }

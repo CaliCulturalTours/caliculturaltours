@@ -51,6 +51,7 @@ const FALLBACK_TOUR_DEFAULTS = {
     "waterfalls": { duration: "04:00:00", meeting: "Pickup anywhere within urban Cali" },
     "cali-salsa-tour": { duration: "04:00:00", meeting: "Pickup anywhere within urban Cali" },
     "salsa-tour": { duration: "04:00:00", meeting: "Pickup anywhere within urban Cali" },
+    "cali-hummingbird-cloud-forest-tour": { duration: "04:00:00", meeting: "Pickup anywhere within urban Cali" },
     "km18-cloud-forest-tour": { duration: "04:00:00", meeting: "Pickup anywhere within urban Cali" },
     "hummingbirds": { duration: "04:00:00", meeting: "Pickup anywhere within urban Cali" },
     "cali-market-fruit-tour": { duration: "03:00:00", meeting: "Galería Alameda main entrance or urban Cali pickup" },
@@ -89,13 +90,21 @@ try {
         }
     }
 
-    // Match either by exact tour_id (new or old slug) or by title search
+    // Match either by exact tour_id (new or legacy alias) or by title search
+    const LEGACY_BOOKING_ALIASES = {
+        "cali-hummingbird-cloud-forest-tour": ["km18-cloud-forest-tour", "hummingbirds"],
+    };
+    const incomingId = String(body.tour_id || "").trim().toLowerCase();
+    const candidateIds = [incomingId, ...(LEGACY_BOOKING_ALIASES[incomingId] || [])].filter(Boolean);
+    const incomingTitle = String(body.tour || "").trim().toLowerCase();
+
     const tourInfo = tourInfoRows.find(row => {
         if (!row || !row[0]) return false;
         const cell = String(row[0]).trim().toLowerCase();
-        const incomingId = String(body.tour_id || "").trim().toLowerCase();
-        const incomingTitle = String(body.tour || "").trim().toLowerCase();
-        return cell === incomingId || incomingTitle.includes(cell) || cell.includes(incomingId);
+        return (
+            candidateIds.some(cid => cell === cid || cell.includes(cid)) ||
+            (incomingTitle && incomingTitle.includes(cell))
+        );
     });
 
     if (tourInfo) {

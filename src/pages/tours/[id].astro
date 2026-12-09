@@ -13,6 +13,16 @@ import {
 export const prerender = false;
 
 const { id } = Astro.params;
+
+const LEGACY_TOUR_REDIRECTS: Record<string, string> = {
+  'km18-cloud-forest-tour': '/tours/cali-hummingbird-cloud-forest-tour',
+  'hummingbirds': '/tours/cali-hummingbird-cloud-forest-tour',
+};
+
+if (id && LEGACY_TOUR_REDIRECTS[id]) {
+  return Astro.redirect(LEGACY_TOUR_REDIRECTS[id], 301);
+}
+
 const { business, tours: allTours } = content;
 const tour = (allTours as any[]).find((t) => t.id === id);
 
@@ -222,12 +232,18 @@ const relatedTours = tour.cross_sell?.tour_ids?.length
 
         {Array.isArray(tour.highlights) && tour.highlights.length > 0 ? (
             <ul class="tour-highlight-list">
-                {tour.highlights.map((item: string) => (
-                    <li>
-                        <i class="fas fa-check-circle" aria-hidden="true"></i>
-                        <span>{item}</span>
-                    </li>
-                ))}
+                {tour.highlights.map((item: string) => {
+                    const colonIdx = item.indexOf(':');
+                    const hasPrefix = colonIdx > 0 && colonIdx < 42;
+                    const prefix = hasPrefix ? item.slice(0, colonIdx + 1) : '';
+                    const bodyText = hasPrefix ? item.slice(colonIdx + 1).trim() : item;
+                    return (
+                        <li>
+                            <i class="fas fa-check-circle" aria-hidden="true"></i>
+                            <span>{prefix && <strong>{prefix} </strong>}{bodyText}</span>
+                        </li>
+                    );
+                })}
             </ul>
         ) : (
             <p>{tour.highlight}</p>
@@ -408,6 +424,47 @@ const relatedTours = tour.cross_sell?.tour_ids?.length
                                         <div class="tour-peace-text">
                                             <strong>{item.label}</strong>
                                             {item.sub && <span>{item.sub}</span>}
+                                        </div>
+                                    </div>
+                                ))}
+                            </div>
+                        </div>
+                    )}
+
+                    {tour.comparison_box && Array.isArray(tour.comparison_box.rows) && tour.comparison_box.rows.length > 0 && (
+                        <div class="itinerary-section tour-comparison-section reveal" style="margin-top: 24px;">
+                            <h4>{tour.comparison_box.title}</h4>
+                            {tour.comparison_box.subtitle && (
+                                <p class="tour-comparison-subtitle">{tour.comparison_box.subtitle}</p>
+                            )}
+                            <div class="tour-comparison-table" role="table" aria-label={tour.comparison_box.title}>
+                                <div class="tour-comp-header" role="row">
+                                    <div class="tour-comp-col-feature" role="columnheader">What Matters</div>
+                                    <div class="tour-comp-col-left" role="columnheader">
+                                        <span class="tour-comp-badge-muted">{tour.comparison_box.left_label}</span>
+                                    </div>
+                                    <div class="tour-comp-col-right" role="columnheader">
+                                        <span class="tour-comp-badge-brand">
+                                            <i class="fas fa-star" aria-hidden="true"></i> {tour.comparison_box.right_label}
+                                        </span>
+                                    </div>
+                                </div>
+                                {tour.comparison_box.rows.map((row: { feature: string; left: string; right: string }) => (
+                                    <div class="tour-comp-row" role="row">
+                                        <div class="tour-comp-feature" role="cell">{row.feature}</div>
+                                        <div class="tour-comp-cell tour-comp-left" role="cell">
+                                            <span class="tour-comp-mobile-label">{tour.comparison_box.left_label}</span>
+                                            <div class="tour-comp-cell-inner">
+                                                <i class="fas fa-times-circle" aria-hidden="true"></i>
+                                                <span>{row.left}</span>
+                                            </div>
+                                        </div>
+                                        <div class="tour-comp-cell tour-comp-right" role="cell">
+                                            <span class="tour-comp-mobile-label">{tour.comparison_box.right_label}</span>
+                                            <div class="tour-comp-cell-inner">
+                                                <i class="fas fa-check-circle" aria-hidden="true"></i>
+                                                <span>{row.right}</span>
+                                            </div>
                                         </div>
                                     </div>
                                 ))}

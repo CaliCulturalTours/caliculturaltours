@@ -615,55 +615,189 @@
       ]
     },
     {
-      "id": "km18-cloud-forest-tour",
+      "id": "cali-hummingbird-cloud-forest-tour",
       "display_order": 40,
-      "title": "Km18 Cloud Forest & Hummingbirds Tour",
+      "title": "Km 18 Cloud Forest & Hummingbirds Tour",
+      "meta_title": "Cali Hummingbird Tour: Easy Km 18 Cloud Forest Escape",
+      "meta_description": "See vibrant hummingbirds 10 steps from your private car in Cali's Km 18 Cloud Forest. Accessible, family-friendly, with coffee & guaranteed departures.",
+      "h1": "Accessible Km 18 Cloud Forest & Hummingbird Watching Tour from Cali",
       "category": "Nature",
-      "description": "Travel to the mist-shrouded Western Andes cloud forest at Km 18 to observe dozens of brilliant hummingbirds up close at Finca Alejandría with a complimentary welcome coffee.",
+      "description": "See vibrant hummingbirds 10 steps from your private car in Cali's Km 18 Cloud Forest: flat roofed viewing porch, complimentary Colombian coffee, oblea dessert, and a playful baby goat stop.",
       "duration": "4 hours",
       "type": "Private vehicle",
-      "feature": "Dozens of hummingbirds",
+      "feature": "10 steps from car · 10+ bird species",
       "price": "From 376,052 COP",
-      "image": "images/tours/Colibríes - hummingbird/IMG_20240818_133159009_HDR.webp",
+      "image": "images/tours/Colibríes - hummingbird/IMG_4742.webp",
       "gallery": [
-        "images/tours/Colibríes - hummingbird/IMG_20240818_130847430.webp",
+        "images/tours/Colibríes - hummingbird/IMG_4742.webp",
         "images/tours/Colibríes - hummingbird/IMG_4720.webp",
         "images/tours/Colibríes - hummingbird/IMG_4737.webp",
-        "images/tours/Colibríes - hummingbird/IMG_20240818_133159009_HDR.webp",
-        "images/tours/Colibríes - hummingbird/IMG_4742.webp",
-        "images/tours/Colibríes - hummingbird/IMG_4817.webp",
         "images/tours/Colibríes - hummingbird/IMG_4818.webp",
         "images/tours/Colibríes - hummingbird/IMG_4822.webp",
+        "images/tours/Colibríes - hummingbird/IMG_20240818_130847430.webp",
+        "images/tours/Colibríes - hummingbird/IMG_20240818_133159009_HDR.webp",
         "images/tours/Colibríes - hummingbird/IMG_4823.webp",
         "images/tours/Colibríes - hummingbird/IMG_4824.webp",
-        "images/tours/Colibríes - hummingbird/IMG_4827.webp"
+        "images/tours/Colibríes - hummingbird/IMG_4827.webp",
+        "images/tours/Colibríes - hummingbird/IMG_4817.webp"
       ],
-      "highlight": "Watch dozens of hummingbird species in extraordinary numbers and proximity at Finca Alejandría, nestled in the cool Andean cloud forest.",
-      "physical_level": "Easy (seating)(all ages) or moderate with optional mountain walk",
+      "highlight": "Observe vibrant Andean hummingbirds and regional cloud-forest birds just 10 flat steps from your private car, with complimentary coffee, an oblea treat, and baby goat bottle-feeding.",
+      "highlights": [
+        "10 Steps from Car to Hummingbirds: Walk onto a flat, roofed viewing porch with chairs, tables, and restrooms: ideal for seniors, families, and travelers with reduced mobility.",
+        "Effortless Andean Wildlife: Easily observe around 5 hummingbird species and 5 other colorful regional birds (tanagers, toucanets, motmots, and caracaras) right at the feeders.",
+        "All-Inclusive Private Logistics: Relax with round-trip private hotel transport that waits for you, avoiding crowded buses and mountain-road stress.",
+        "Sweet Countryside Finish: Enjoy complimentary Colombian coffee, a classic oblea wafer dessert, and a playful baby goat bottle-feeding stop on the way back.",
+        "100% Guaranteed Departures: Book solo or last-minute with total confidence: we never cancel due to low group numbers."
+      ],
+      "physical_level": "Very easy: 10 flat steps to roofed viewing porch (optional mountain trail)",
       "languages": "Guides available in English, Spanish & Portuguese",
-      "meeting_point": "Pickup anywhere within urban Cali",
+      "meeting_point": "Private pickup at your hotel or Airbnb in Cali (8:00 AM or 2:00 PM)",
       "included": [
-        "Round-trip transport",
-        "Bilingual guide",
-        "Paradise entry",
-        "Welcome coffee",
-        "Local dessert (on the way back)"
+        "Private round-trip transportation from your Cali hotel (your vehicle stays with you)",
+        "Entry ticket to the Km 18 Cloud Forest bird paradise",
+        "Bilingual local guide for personalized logistics and cultural context (non-certified bird specialist)",
+        "1 complimentary cup of Colombian coffee",
+        "1 complimentary traditional oblea dessert",
+        "1 baby goat feeding bottle on the return stop",
+        "Guaranteed departure from just 1 traveler"
       ],
       "not_included": [
-        "Additional food & drinks",
-        "Gratuities / Tips"
+        "Extra meals or snacks (fresh breakfasts and extra desserts can be purchased on-site)",
+        "Optional tips for your guide and driver"
       ],
       "itinerary": [
-        "Pickup at your accommodation in Cali.",
-        "Scenic 1h Drive — mountain route into the western Andes (last stretch on an unpaved road).",
-        "1h 45min at the Paradise — dozens of hummingbirds at feeders, other forest species at banana feeders, photography opportunities, and relaxation in the mountain climate with welcome coffee.",
-        "15-min Local Dessert Stop — on the way back, as well as pet baby goats.",
-        "1h Drive Back — drop-off at your accommodation."
+        {
+          "badge": "Pickup",
+          "title": "Hotel Pickup (8:00 AM or 2:00 PM)",
+          "text": "Meet your bilingual local host and private driver at your Cali hotel. We schedule morning and afternoon slots to bypass lunch-hour congestion."
+        },
+        {
+          "badge": "Step 1",
+          "title": "Scenic Climb to Km 18 Cloud Forest",
+          "text": "Enjoy a comfortable 1-hour drive up into the cool Andes from central districts (El Peñón, San Antonio, Centenario, Versalles, Miraflores) or about 1.5 hours from South Cali (Ciudad Jardín, Pance)."
+        },
+        {
+          "badge": "Step 2",
+          "title": "Effortless Hummingbird & Bird Watching",
+          "text": "Step out of the car and walk just 10 flat steps to the sheltered viewing house. Sip complimentary Colombian coffee while photographing hummingbirds, tanagers, toucanets, and motmots up close at the feeders."
+        },
+        {
+          "badge": "Optional",
+          "title": "Optional Mountain Trails",
+          "text": "Want a quick stretch? Take the gentle 2-minute garden loop or tackle an optional 40-minute mountain trail with moderate-to-steep slopes. No hiking is required to enjoy the birds."
+        },
+        {
+          "badge": "Step 3",
+          "title": "Oblea & Baby Goat Stop",
+          "text": "On the descent back to Cali, pause at a beloved roadside spot to enjoy a complimentary oblea wafer treat and bottle-feed a baby goat."
+        },
+        {
+          "badge": "Return",
+          "title": "Hotel Drop-Off",
+          "text": "Return comfortably to your hotel doorstep after a smooth 4-hour countryside escape."
+        }
       ],
+      "comparison_box": {
+        "title": "Why Choose Our Easy Cloud Forest Escape?",
+        "subtitle": "Not every traveler wants a 4:30 AM muddy trek. See how our relaxed, private-feel Km 18 outing compares to hardcore birding expeditions:",
+        "left_label": "Hardcore 5 AM Birding Tours",
+        "right_label": "Our Relaxed Private-Feel Escape",
+        "rows": [
+          {
+            "feature": "Departure Time",
+            "left": "4:30 to 5:00 AM wake-up calls",
+            "right": "Comfortable 8:00 AM or 2:00 PM hotel pickup"
+          },
+          {
+            "feature": "Accessibility & Effort",
+            "left": "Steep, muddy trails & heavy gear required",
+            "right": "10 flat steps to a roofed porch with chairs & restrooms"
+          },
+          {
+            "feature": "Transportation",
+            "left": "Shared vans or rural transfers",
+            "right": "Private car & driver waiting for you door-to-door"
+          },
+          {
+            "feature": "Local Countryside Flavor",
+            "left": "Strictly technical species checklists",
+            "right": "Complimentary coffee, oblea dessert & baby goat stop"
+          },
+          {
+            "feature": "Group Minimums",
+            "left": "Often cancelled without 2 to 4+ bookings",
+            "right": "100% guaranteed departure from just 1 traveler"
+          }
+        ]
+      },
+      "discovery_grid": {
+        "title": "Birds of the San Antonio Cloud Forest (Km 18)",
+        "subtitle": "Perched at roughly 1,800 to 2,100 meters in Colombia's Western Andes, the San Antonio Cloud Forest at Km 18 sits right where warm, humid Pacific Ocean air collides with cool mountain peaks. This constant mist nurtures towering trees draped in orchids, bromeliads, wild berries, and nectar-rich flowers year-round, making it one of the most biodiverse bird corridors near any major South American city. Within just an hour of downtown Cali, this protected cloud-forest ecosystem shelters over 40 hummingbird species alongside more than 100 resident and migratory Andean birds. Because open-air feeders sit right beside natural forest canopy, you can observe dazzling wildlife up close without strenuous hiking or specialized equipment. Whether you bring a telephoto lens or a smartphone, vibrant feathers appear inches from your coffee cup.",
+        "items": [
+          {
+            "name": "Hummingbirds",
+            "flavor": "Nectar Feeders",
+            "image": "images/tours/Colibríes - hummingbird/IMG_4742.webp",
+            "alt": "Iridescent hummingbirds perched at a red nectar feeder in Cali's Km 18 Cloud Forest",
+            "description": "Watch Booted Racket-tails, White-necked Jacobins, Andean Emeralds, and Green Hermits darting and hovering inches from the sheltered porch as they sip from open-air nectar feeders."
+          },
+          {
+            "name": "Colorful Tanagers",
+            "flavor": "Fruit Feeders",
+            "image": "images/tours/Colibríes - hummingbird/IMG_4818.webp",
+            "alt": "Blue-winged Mountain Tanager perched in the San Antonio Cloud Forest near Cali",
+            "description": "Spot vivid flashes of cobalt blue, sunlit yellow, and emerald green as Blue-winged Mountain Tanagers, Golden Tanagers, and Summer Tanagers hop onto the bamboo banana feeders."
+          },
+          {
+            "name": "Andean Motmots",
+            "flavor": "Forest Royalty",
+            "image": "images/tours/Colibríes - hummingbird/birds/andean-motmot-km18-cali.webp",
+            "alt": "Andean Motmot with turquoise crown and racket tail in Cali's Km 18 Cloud Forest",
+            "description": "Admire this calm, turquoise-crowned emerald bird perched on mossy branches near the viewing house, famous for gently swinging its long racket-tipped tail like a pendulum."
+          },
+          {
+            "name": "Crimson-rumped Toucanets",
+            "flavor": "Cloud Forest Gem",
+            "image": "images/tours/Colibríes - hummingbird/birds/crimson-rumped-toucanet-km18-cali.webp",
+            "alt": "Crimson-rumped Toucanet perched on a mossy branch in Colombia's Western Andes",
+            "description": "Look out for these lively emerald mountain toucans marked with a deep crimson lower back and a bold maroon-and-ivory bill as they glide down from the misty forest canopy."
+          }
+        ]
+      },
       "notes": [
-        "Colombia has the highest number of hummingbird species in the world. Unlike zoos or aviaries, this paradise is completely open — birds arrive freely, offering an ethical and genuine wildlife experience.",
-        "Bring: light sweater or jacket (the cloud forest can be cool), comfortable shoes if you want to walk."
-      ]
+        "Accessibility First: Unlike strenuous birding treks, this outing is built for comfort. The main viewing terrace is flat, covered, and equipped with seating and restrooms just 10 steps from the parking lot.",
+        "Casual vs. Technical Birding: This experience is crafted for amateur nature lovers and casual photographers. Your bilingual guide provides warm hospitality and seamless logistics rather than certified ornithological expertise.",
+        "Seasonal Wildlife Note: Birds visit the sanctuary year-round. However, feeder traffic fluctuates naturally throughout the year: when the surrounding cloud forest is rich with wild blossoms and fruit, fewer birds gather at the feeders at once.",
+        "Pickup Location & Timing: Travelers staying in South Cali (Ciudad Jardín, Pance, Hilton Garden Inn, NH Royal) should note that longer city transit (approx. 1.5 hours each way) may slightly reduce total viewing time at the sanctuary.",
+        "Guaranteed Departure Promise: Even if you are a solo traveler booking the night before, your tour runs as scheduled with no minimum participant requirement.",
+        "What to Bring: A light jacket or sweater for the cool mountain air, comfortable closed-toe shoes (especially if you plan to walk the optional 40-minute trail), insect repellent, and your camera/cellphone."
+      ],
+      "faqs": [
+        {
+          "question": "When is the best time of year to see hummingbirds in Cali's Km 18 Cloud Forest?",
+          "answer": "Hummingbirds and colorful cloud-forest birds visit the Km 18 sanctuary all year round, so there is no bad month to go. The driest, sunniest months for easy outdoor photography are typically December through February and June through August, while North American migratory birds boost overall species variety from October through April. Keep in mind that feeder traffic fluctuates naturally throughout the year: when the surrounding cloud forest is rich with wild blossoms and fruiting trees, birds forage more widely across the canopy and slightly fewer gather at the feeders at once, though sightings remain rewarding in every season."
+        },
+        {
+          "question": "Do I need hiking boots or experience for the Cali hummingbird tour?",
+          "answer": "Not at all. No hiking boots, heavy gear, or birdwatching experience are required. You step out of your private vehicle and walk just 10 flat steps onto a roofed viewing porch with chairs, tables, and restrooms right beside the feeders. Comfortable closed-toe walking shoes are only helpful if you choose to explore the optional 40-minute mountain trail."
+        },
+        {
+          "question": "How far is Km 18 from Cali hotels?",
+          "answer": "From central Cali districts such as El Peñón, San Antonio, Centenario, Versalles, Miraflores, and Hotel InterContinental Cali, the scenic climb to Km 18 takes about 45 to 60 minutes each way. From South Cali neighborhoods like Ciudad Jardín and Pance (including Hilton Garden Inn and NH Royal), plan for roughly 1.5 hours each way depending on city traffic."
+        },
+        {
+          "question": "Is this tour suitable for solo travelers or seniors?",
+          "answer": "Yes, it is specifically designed to be comfortable and worry-free for both seniors and solo travelers. The viewing porch sits just 10 flat steps from your private waiting car with covered seating and clean restrooms, ideal even for guests with reduced mobility. Plus, every departure is 100% guaranteed starting from just 1 traveler, so solo visitors never face cancellations."
+        }
+      ],
+      "cross_sell": {
+        "heading": "Pair Your Morning in Nature with Cali's Afternoon Flavors",
+        "subtitle": "Short on time in Cali? Book our 8:00 AM Km 18 Cloud Forest escape and pair it effortlessly with our Cali Street Food Walking Tour (3:30 PM or 6:00 PM departures) or our Galeria Alameda Exotic Fruit Tour to experience Andean wildlife and authentic local flavors in a single day.",
+        "tour_ids": [
+          "cali-street-food-tour",
+          "cali-market-fruit-tour"
+        ]
+      }
     },
     {
       "id": "pance-waterfalls-tour",

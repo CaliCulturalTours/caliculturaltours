@@ -12,7 +12,18 @@ export default defineConfig({
   redirects: {
     '/tours/waterfalls': '/tours/pance-waterfalls-tour',
     '/tours/salsa-tour': '/tours/cali-salsa-tour',
-    '/tours/hummingbirds': '/tours/km18-cloud-forest-tour',
+    '/tours/hummingbirds': {
+      status: 301,
+      destination: '/tours/cali-hummingbird-cloud-forest-tour',
+    },
+    '/tours/km18-cloud-forest-tour': {
+      status: 301,
+      destination: '/tours/cali-hummingbird-cloud-forest-tour',
+    },
+    '/cali-hummingbird-cloud-forest-tour': {
+      status: 301,
+      destination: '/tours/cali-hummingbird-cloud-forest-tour',
+    },
     '/tours/market-tour': '/tours/cali-market-fruit-tour',
     '/tours/coffee-tasting': '/tours/colombian-coffee-tasting-cali',
     '/tours/street-food': '/tours/cali-street-food-tour',

@@ -1,4 +1,21 @@
 {
+  "redirects": [
+    {
+      "source": "/tours/km18-cloud-forest-tour",
+      "destination": "/tours/cali-hummingbird-cloud-forest-tour",
+      "statusCode": 301
+    },
+    {
+      "source": "/tours/hummingbirds",
+      "destination": "/tours/cali-hummingbird-cloud-forest-tour",
+      "statusCode": 301
+    },
+    {
+      "source": "/cali-hummingbird-cloud-forest-tour",
+      "destination": "/tours/cali-hummingbird-cloud-forest-tour",
+      "statusCode": 301
+    }
+  ],
   "headers": [
     {
       "source": "/images/(.*)",
